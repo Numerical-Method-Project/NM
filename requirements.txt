@@ -1,0 +1,3 @@
+numpy>=1.24   # not required by the toolkit itself; allowed for vector ops only
+matplotlib>=3.7
+pytest>=7
